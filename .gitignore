@@ -1,0 +1,72 @@
+# ── Sekrety i dane lokalne (NIGDY do repo) ─────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials*.json
+storage_state*
+worker-data/*
+!worker-data/.gitkeep
+
+# ── Bazy, dumpy, backupy ───────────────────────────────────────────
+*.dump
+*.sql.gz
+*.pgdump
+*.sqlite
+*.sqlite3
+*.db
+backups/
+pgdata/
+
+# ── Zrzuty ekranu i artefakty Playwrighta ──────────────────────────
+screenshots/
+playwright-report/
+test-results/
+traces/
+*.har
+
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ── Frontend ───────────────────────────────────────────────────────
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+coverage/
+npm-debug.log*
+
+# ── Logi ───────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Edytory i system ───────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Lokalna konfiguracja narzędzi AI ───────────────────────────────
+.claude/settings.local.json
+
+# Cache narzędzi projektowych
+.impeccable/
+
+# Osobisty profil (stawki, preferencje); w repo tylko profile.example.yaml
+config/profile.yaml

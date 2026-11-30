@@ -1,0 +1,23 @@
+# Skopiuj do config/profile.yaml i uzupełnij swoimi danymi.
+# Właściwy profile.yaml jest w .gitignore (zawiera stawki i preferencje).
+owner:
+  summary: "Krótki opis: stack i doświadczenie, np. Backend Python developer: FastAPI, PostgreSQL, Docker."
+  languages: [pl, en]
+  hourly_rate_pln: 100
+  min_project_pln: 500
+  max_hours_per_project: 40
+
+freelance:
+  include_keywords: [python, fastapi, scraper, api, bot, automatyzacja]
+  exclude_keywords: [wordpress, logo, grafika, seo]
+  min_budget_pln: 500
+
+job:
+  include_keywords: [python, backend, fastapi]
+  exclude_keywords: [php]
+  min_salary_pln_month: 10000
+  remote_only: false
+  locations: [Warszawa, Remote]
+
+notifications:
+  min_score: 70
